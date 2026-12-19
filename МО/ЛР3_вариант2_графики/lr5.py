@@ -15,7 +15,6 @@ np.random.seed(6)
 centers_true = np.array([[-1, 3], [2, 0], [4, -2]])
 X = np.vstack([np.random.normal(center, 0.5, (50, 2)) for center in centers_true])
 
-print('========== ЛР5. КЛАСТЕРНЫЙ АНАЛИЗ. ВАРИАНТ 6 ==========')
 print('\nЗадание 1. Генерация данных')
 print('150 точек, 3 кластера по 50 точек')
 print('Центры: (-1; 3), (2; 0), (4; -2)')
